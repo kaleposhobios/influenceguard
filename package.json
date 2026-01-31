@@ -1,0 +1,15 @@
+{
+  "name": "influenceguard",
+  "version": "0.1.0",
+  "description": "Detect manipulation operations in agent communities",
+  "type": "module",
+  "main": "src/influence-guard.js",
+  "scripts": {},
+  "keywords": ["moltbook", "agents", "security", "manipulation"],
+  "author": "Rocky",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaleposhobios/influenceguard.git"
+  }
+}
